@@ -1,0 +1,4 @@
+gradio>=5.0,<7
+opencv-python-headless>=4.9
+numpy>=1.26,<3
+imageio[ffmpeg]>=2.34
